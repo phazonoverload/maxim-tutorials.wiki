@@ -7,13 +7,22 @@ Here are some basic tutorials on how to achieve various things with maximJs.
 * [Setting up your play loop](https://github.com/phazonoverload/maxim-tutorials/wiki/Setting-up-your-play-loop)
 * [Playing back a sample](https://github.com/phazonoverload/maxim-tutorials/wiki/Playing-back-a-sample)
 * Using a phasor to control time (and using `playOnce()`) (coming soon)
+
+## Adding effects
+
 * Pitch shifting and time stretching (coming soon)
 * Pitchstretch (coming soon)
 * Using delay (coming soon)
+
+# Oscillator
+
 * Setting up an oscillator (coming soon)
 * Different types of wave (coming soon)
 * Envelopes (coming soon)
 * Using an audio modulator (coming soon)
 * Using an frequency modulator (coming soon)
 * Playing a harmonic series (coming soon)
+
+## Misc 
+
 * Converting midi values to frequencies (coming soon)
