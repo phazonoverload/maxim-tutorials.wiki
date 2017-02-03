@@ -14,7 +14,7 @@ Here are some basic tutorials on how to achieve various things with maximJs.
 * Pitchstretch (coming soon)
 * Using delay (coming soon)
 
-# Oscillator
+## Oscillator
 
 * Setting up an oscillator (coming soon)
 * Different types of wave (coming soon)
