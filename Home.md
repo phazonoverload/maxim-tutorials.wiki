@@ -17,7 +17,7 @@ Here are some basic tutorials on how to achieve various things with maximJs.
 
 ## Oscillator
 
-* Setting up an oscillator (coming soon)
+* [Setting up an oscillator](https://github.com/phazonoverload/maxim-tutorials/wiki/Setting-up-an-oscillator)
 * Different types of wave (coming soon)
 * Envelopes (coming soon)
 * Using an audio modulator (coming soon)
