@@ -9,13 +9,14 @@ function setup() {
 }
 ```
 
-**Step 1** - Load our sample in to our audio context, during setup. 
+**Step 1** - Create a new maxiSample() object and load our sample, during setup. 
 
 <pre>
 function setup() {
   audio.play = playLoop;
   audio.init();
-  <b>audio.loadSample("example.mp3", audio);</b>
+  <b>sound = new maximJs.maxiSample();
+  <b>audio.loadSample("example.mp3", sound);</b>
 }
 </pre>
 
@@ -23,7 +24,7 @@ function setup() {
 
 ```
 function playLoop(){
-  if(loopingPlayer.isReady() ) {
+  if(sound.isReady()) {
     // Magic here
   } else {
     this.output = 0;
@@ -37,8 +38,8 @@ The else condition sets the volume to 0.
 
 <pre>
 function playLoop(){
-  if(loopingPlayer.isReady() ) {
-    <b>this.output = audio.play();</b>
+  if(sound.isReady() ) {
+    <b>this.output = sound.play();</b>
   } else {
     this.output = 0;
   }
