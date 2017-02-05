@@ -30,3 +30,5 @@ function playLoop() {
 </pre>
 
 This will output a sinewave oscillating at 440 Hz.
+
+For reference, the audible hearing range is between 20 Hz and 20,000 Hz.
