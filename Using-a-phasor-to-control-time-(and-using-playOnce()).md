@@ -8,8 +8,8 @@ var audio = new maximJs.maxiAudio();
 function setup() {
   audio.play = playLoop;
   audio.init();
-  sound = new maximJs.maxiSample();
-  audio.loadSample("assets/click.mp3", sound);
+  click = new maximJs.maxiSample();
+  audio.loadSample("assets/click.mp3", click);
 }
 ```
 
@@ -54,7 +54,7 @@ if(currentCount < 0.5 && !isTriggered) {
   isTriggered = true;
 
   <b>if(playhead % 4 == 0) {
-    sound.trigger();
+    click.trigger();
   }</b>
 
 } else if (currentCount > 0.5) {
@@ -73,14 +73,14 @@ function playLoop(){
     isTriggered = true;
 
     if(playhead % 2 == 0) {
-      sound.trigger();
+      click.trigger();
     }
 
   } else if (currentCount > 0.5) {
     isTriggered = false;
   }
 
-  <b>this.output = sound.playOnce();</b>
+  <b>this.output = click.playOnce();</b>
 }
 </pre>
 
