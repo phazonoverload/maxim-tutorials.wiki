@@ -20,7 +20,7 @@ Here are some basic tutorials on how to achieve various things with maximJs.
 * [Setting up an oscillator](https://github.com/phazonoverload/maxim-tutorials/wiki/Setting-up-an-oscillator)
 * [Using an ADSR Envelope](https://github.com/phazonoverload/maxim-tutorials/wiki/Using-an-ADSR-Envelope)
 * [Setting up an audio modulator](https://github.com/phazonoverload/maxim-tutorials/wiki/Setting-up-an-audio-modulator)
-* Using an frequency modulator (coming soon)
+* [Setting up a frequency modulator](https://github.com/phazonoverload/maxim-tutorials/wiki/Setting-up-a-frequency-modulator)
 * Playing a harmonic series (coming soon)
 
 ## Misc 
