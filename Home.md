@@ -11,7 +11,8 @@ Here are some basic tutorials on how to achieve various things with maximJs.
 
 ## Adding effects
 
-* Pitch shifting and time stretching (coming soon)
+* [Using maxiPitchShift on a sample](https://github.com/phazonoverload/maxim-tutorials/wiki/Using-maxiPitchShift-on-a-sample)
+* Using maxiTimestretch on a sample (coming soon)
 * Pitchstretch (coming soon)
 * Using delay (coming soon)
 
