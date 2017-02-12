@@ -13,7 +13,7 @@ Here are some basic tutorials on how to achieve various things with maximJs.
 
 * [Using maxiPitchShift on a sample](https://github.com/phazonoverload/maxim-tutorials/wiki/Using-maxiPitchShift-on-a-sample)
 * [Using maxiTimestretch on a sample](https://github.com/phazonoverload/maxim-tutorials/wiki/Using-maxiTimestretch-on-a-sample)
-* Pitchstretch (coming soon)
+* [Using maxiPitchStretch on a sample](https://github.com/phazonoverload/maxim-tutorials/wiki/Using-maxiPitchStretch-on-a-sample)
 * Using delay (coming soon)
 
 ## Oscillator
