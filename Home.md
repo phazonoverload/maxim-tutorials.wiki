@@ -8,6 +8,7 @@ Here are some basic tutorials on how to achieve various things with maximJs.
 * [Playing back a sample](https://github.com/phazonoverload/maxim-tutorials/wiki/Playing-back-a-sample)
 * [Using a phasor to control time (and using `playOnce()`)](https://github.com/phazonoverload/maxim-tutorials/wiki/Using-a-phasor-to-control-time-(and-using-playOnce()))
     * [Playing multiple samples controlled with the playhead](https://github.com/phazonoverload/maxim-tutorials/wiki/Playing-multiple-samples-controlled-with-the-playhead)
+* [Draw values on the screen](https://github.com/phazonoverload/maxim-tutorials/wiki/Draw-values-on-screen)
 
 ## Adding effects
 
