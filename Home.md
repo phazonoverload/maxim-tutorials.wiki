@@ -25,4 +25,4 @@ Here are some basic tutorials on how to achieve various things with maximJs.
 
 ## Envelopes
 
-* [ADSR Envelope](https://github.com/phazonoverload/maxim-tutorials/wiki/Using-an-ADSR-Envelope)
+* [ADSR Envelope](https://github.com/phazonoverload/maxim-tutorials/wiki/ADSR-Envelope)
