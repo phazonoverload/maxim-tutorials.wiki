@@ -29,3 +29,7 @@ Here are some basic tutorials on how to achieve various things with maximJs.
 * [AR Envelope](https://github.com/phazonoverload/maxim-tutorials/wiki/AR-Envelope)
 * [ASR Envelope](https://github.com/phazonoverload/maxim-tutorials/wiki/ASR-Envelope)
 * [Line & xLine Envelope](https://github.com/phazonoverload/maxim-tutorials/wiki/Line-&-xLine-Envelope)
+
+## Misc
+
+* [Using filters](https://github.com/phazonoverload/maxim-tutorials/wiki/Using-filters)
