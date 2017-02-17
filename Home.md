@@ -26,3 +26,6 @@ Here are some basic tutorials on how to achieve various things with maximJs.
 ## Envelopes
 
 * [ADSR Envelope](https://github.com/phazonoverload/maxim-tutorials/wiki/ADSR-Envelope)
+* [AR Envelope](https://github.com/phazonoverload/maxim-tutorials/wiki/AR-Envelope)
+* [ASR Envelope](https://github.com/phazonoverload/maxim-tutorials/wiki/ASR-Envelope)
+* [Line & xLine Envelope](https://github.com/phazonoverload/maxim-tutorials/wiki/Line-&-xLine-Envelope)
