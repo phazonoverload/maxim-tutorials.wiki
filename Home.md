@@ -33,3 +33,4 @@ Here are some basic tutorials on how to achieve various things with maximJs.
 ## Misc
 
 * [Using filters](https://github.com/phazonoverload/maxim-tutorials/wiki/Using-filters)
+* [Panning sound](https://github.com/phazonoverload/maxim-tutorials/wiki/Panning-sound)
