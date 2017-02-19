@@ -27,7 +27,13 @@ function playLoop() {
 
 This will just output a random string of numbers, resulting in white noise
 
-**Step 2** - Pass the output through a filter
+**Step 2** - Set up our filter object as a global variable
+
+```
+var myFilter = maximEx.filter();
+```
+
+**Step 3** - Pass the output through a filter
 
 <pre>
 function playLoop() {
