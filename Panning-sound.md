@@ -42,7 +42,7 @@ function setup() {
 
 <pre>
 function playLoop() {
-  <b>panner.stereo(random(-0.25, 0.25), stereo, panAmount);</b>
+  <b>mixer.stereo(random(-0.25, 0.25), stereo, panAmount);</b>
   this.output = 0;
 }
 </pre>
