@@ -40,7 +40,7 @@ This sets the value of variable `freq` to a changing stream of numbers generated
 <pre>
 function playLoop() {
   var freq = (ampMod.sinewave(8)+1)/2;
-  freq = map(freq, -1, 1, 400, 800);
+  <b>freq = map(freq, -1, 1, 400, 800);</b>
   this.output = osc.sinewave(440);
 }
 </pre>
